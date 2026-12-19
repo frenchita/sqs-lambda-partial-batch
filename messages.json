@@ -1,0 +1,5 @@
+[
+  {"Id": "good-a", "MessageBody": "ok-a"},
+  {"Id": "bad", "MessageBody": "fail"},
+  {"Id": "good-b", "MessageBody": "ok-b"}
+]
